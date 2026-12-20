@@ -1,0 +1,6 @@
+{
+  "name": "RamPamPam",
+  "description": "GitHub README studio, visual installation guide, animated tutorials, and interactive disk space analyzer showcase for RamPamPam — a read-only, in-memory Python disk analyzer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
