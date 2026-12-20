@@ -2,7 +2,7 @@
 
 # RamPamPam
 
-.[[RamPamPam.py](https://github.com/vasymusprime/RamPamPam/blob/main/public/assets/aistudio/RamPamPam.py)
+.[RamPamPam.py](https://github.com/vasymusprime/RamPamPam/blob/main/public/assets/aistudio/RamPamPam.py)
 
 **Read-only, in-memory Python disk space analyzer with interactive squarified treemaps, two-stage BLAKE2b duplicate detection, archive inspection, and RAM snapshot diffs.**
 
